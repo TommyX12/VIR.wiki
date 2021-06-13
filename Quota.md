@@ -8,7 +8,7 @@ If you are new to VIR, you should add a "default" rule by clicking on the **New 
 
 You can add more quota rules on the **Quota** tab, and reorder them by dragging and dropping. Quota rules further down the list have **higher priority**. Each rule should affect one or more days; on any given day, the quota for the day will be set by **the highest-priority rule that affects this day**. This means quota rules that affect the same days will *override* each other, instead of being added together.
 
-Each quota rule consists of three things: how it repeats, the optional start/end dates, and the amount.
+Each quota rule consists of three things: how it repeats, its optional start/end dates, and its amount.
 
 To define the repetition pattern, you can choose from the following options:
 - **"On"**, which means that this rule affects a single day;
