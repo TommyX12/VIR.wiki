@@ -12,8 +12,6 @@ Click **New Item** to add an item. The basic attributes are:
 - The parent of the item. See [the subsection](#child-items) for more details.
 - The defer date and/or due date of the item. See [the subsection](#defer-date-and-due-date) for more details.
 
-## Defer date and due date
-
 ## Child items
 
 TODO
@@ -23,3 +21,7 @@ TODO items with children should have a cost of 0.
 TODO how the defer date and due date work with parent/child relationships
 
 In the **Items** tab, you can click on the "Add" icon to the right of each item to add a child item.
+
+## Defer date and due date
+
+TODO
