@@ -22,7 +22,7 @@ You can also optionally limit the start and/or end dates of a rule (unless you s
 
 ## Quick-edit from the timeline
 
-You can also perform quick-edit the quota amount of any given day from the **Timeline** tab. Simply click on the quota number and enter the desired amount. Doing so is equivalent to adding a new rule (at the bottom of the list) that affects the given day only; if the given day is currently affected by a single-day rule, this rule will be edited instead.
+You can also perform quick-edit the quota amount of any given day from the **Timeline** tab. Simply click on the quota number and enter the desired amount. Doing so is equivalent to adding a new rule (at the bottom of the list) that affects the given day only; however, if the given day is currently affected by a single-day rule, this rule will be edited instead.
 
 ## Auto clean-up of unused quota rules
 
