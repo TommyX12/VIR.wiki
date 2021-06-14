@@ -5,3 +5,10 @@ The following is the basic workflow for using VIR:
 - Add [items](Items) to VIR. Each item is a (possibly repeating) task that you can complete. Usually, each item should come with an estimate of how much time it needs.
 - View the [timeline](Timeline) calendar. VIR will automatically suggest a schedule for you using the quota and items you entered. If some tasks are unable to be completed, the [alerts](Alerts) tab will show the warnings. You can optionally customize the schedule.
 - As you work on the tasks, [document the time](Time%20Tracking) you spent; once you complete a task, mark it as completed. This allows VIR to calculate the estimated remainder of tasks.
+
+## Other features
+
+- You can undo/redo by clicking on the respective buttons on the top bar.
+- You can switch between dark and light themes by using the toggle button on the top bar.
+- The left sidebar, by default, shows the current plan for today and allows you to quickly make changes or track progress.
+- VIR comes with a simple timer utility to help you with time tracking. The timer can be toggled by clicking on the timer icon on the top bar.
