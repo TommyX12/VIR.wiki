@@ -9,7 +9,7 @@ The **Items** tab shows all your items. By default, only active (incomplete) ite
 Click **New Item** to add an item. The basic attributes are:
 - The name of the item.
 - The cost of the item, which is the number of sessions (see [Quota](Quota)) needed to complete the item. If the cost field is left blank, it will be treated as 0, and VIR will no longer plan sessions for this item on the calendar; however, the item may still be seen and completed from the items tab.
-- The parent of the item. See (Child items)[#child-items] for more details.
+- The parent of the item. See [Child items](#child-items) for more details.
 
 ## Child items
 
