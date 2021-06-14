@@ -16,3 +16,5 @@ To define the repetition pattern, you can choose from the following options:
 - **"Every Weekend"**, which means that this rule affects every Saturday and Sunday;
 - **"Custom"**, which means that you can then customize the days of the week when this rule is in effect.
 
+You can also optionally limit the start and/or end dates of a rule (unless you selected the **"On"** pattern above). If you want the rule to repeat forever, select **"Always"**.
+
