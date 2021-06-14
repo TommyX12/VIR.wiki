@@ -26,4 +26,4 @@ You can also perform quick-edit the quota amount of any given day from the **Tim
 
 ## Auto clean-up of unused quota rules
 
-Any quota rule that has an end date may be automatically deleted if its end date is more than 7 days in the past.
+Any quota rule that has an end date (including single-day rules) may be automatically deleted if its end date is more than 7 days in the past.
