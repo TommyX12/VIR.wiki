@@ -17,11 +17,10 @@ Click **New Item** to add an item. The basic attributes are:
 TODO
 
 TODO items with children should have a cost of 0.
-
-TODO how the defer date and due date work with parent/child relationships
-
 In the **Items** tab, you can click on the "Add" icon to the right of each item to add a child item.
 
 ## Defer date and due date
 
 TODO
+
+TODO how the defer date and due date work with parent/child relationships
