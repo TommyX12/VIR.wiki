@@ -14,6 +14,8 @@ Click **New Item** to add an item, or click on an existing item to edit it. The 
 
 In the items list, you can click on the checkbox to the left of each item to mark it as completed.
 
+The items list also shows other useful information, such as the completed vs total cost of each item, and the estimated completion date according to VIR's heuristic.
+
 ## Child items
 
 Each item can belong to zero or one parent item. A top-level item is an item that doesn't have a parent.
