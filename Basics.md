@@ -1,6 +1,6 @@
 ## Introduction
 
-At start-up, VIR will ask you for the save-file location. Simply select a folder, and VIR will use it to store all your data.
+At start-up, VIR will ask you for the save-file location. Simply select a folder, and VIR will use it to store all your data. You can also change it by clicking on the settings icon on the top right.
 
 The following is the basic workflow for using VIR:
 - Specify [quota](Quota). Quota defines the amount of free time that you allocate to work on tasks in VIR.
