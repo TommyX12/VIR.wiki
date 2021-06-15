@@ -11,4 +11,8 @@ You can also drag-and-drop sessions on the timeline to move them. Note that if y
 
 ## Auto scheduling
 
+VIR's scheduling algorithm is simple and predictable. On any given day, as long as there's some unused quota available, VIR will simply plan to work on the next item on the [queue](Queue) that is available (i.e. not deferred). Usually, the queue is ordered by the items' due dates, which means VIR will simply choose to work on the next item that is due the earliest.
+
+On the timeline, there is an option to temporarily view the "late strategy" schedule. You can toggle late strategy by clicking on the hourglass icon on the top right of the timeline, and the projected sessions will change accordingly. Late strategy means doing things as late as possible. Such a strategy is useful for understanding the overall "stress" of your schedule, and how much free time you will have in the best-case scenario.
+
 TODO the late strategy
