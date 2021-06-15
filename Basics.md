@@ -1,5 +1,7 @@
 ## Introduction
 
+At start-up, VIR will ask you for the save-file location. Simply select a folder, and VIR will use it to store all your data.
+
 The following is the basic workflow for using VIR:
 - Specify [quota](Quota). Quota defines the amount of free time that you allocate to work on tasks in VIR.
 - Add [items](Items) to VIR. Each item is a (possibly repeating) task that you can complete. Usually, each item should come with an estimate of how much time it needs.
