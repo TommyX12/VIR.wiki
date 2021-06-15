@@ -21,7 +21,7 @@ Each item can belong to zero or one parent item. A top-level item is an item tha
 In the **Items** tab, you can click on the "Add" icon to the right of each item to add a child item. You can also set the parent of a new item directly in the editor dialog.
 
 The effects of parent-child relationships are:
-- When you mark a parent item as completed, each child item is also marked as completed.
+- When you mark a parent item as completed, each child item is also marked as completed. Note that marking all child items as completed will not automatically mark the parent item as completed.
 - If an item has child items, the parent item's cost will be entirely determined by the sum of the child items costs, and the user-entered cost value for the parent item is ignored.
 - Whenever you fuzzy-search for child items, you can try to search for the "full-path". For example, if you have an item named "Laundry" under the parent item "Chore", you can use the query "chorelaundry" to fuzzy-search for the child item. This helps with disambiguation as well.
 - See [Defer date and due date](#defer-date-and-due-date) for more details about how defer/due dates work with child items.
