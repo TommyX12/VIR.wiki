@@ -7,7 +7,7 @@ Visit a page for more details. Check out the [Basics](Basics) guide for an intro
 VIR is built
 with [angular-electron](https://github.com/maximegris/angular-electron). Windows, MacOS, and Linux are all supported. Grab your binary from the [releases section](https://github.com/TommyX12/VIR/releases).
 
-### Building the Binary
+### Building the Binary Yourself
 
 1. Clone the repository:
    ```bash
