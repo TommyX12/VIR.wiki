@@ -5,7 +5,7 @@ Visit a page for more details. Check out the [Basics](Basics) guide for an intro
 ## Getting Started
 
 VIR is built
-with [angular-electron](https://github.com/maximegris/angular-electron).
+with [angular-electron](https://github.com/maximegris/angular-electron). Windows, MacOS, and Linux are all supported.
 
 ### Building the Binary
 
@@ -24,6 +24,7 @@ with [angular-electron](https://github.com/maximegris/angular-electron).
    ```
    The built binary will be in `./release`.
    - **Mac**: Go to `./release`, and open the `.dmg` file.
+   - **Windows**: Go to `./release`, and open the `.exe` file.
 
 ### Development Build
 
