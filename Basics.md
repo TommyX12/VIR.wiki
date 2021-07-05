@@ -15,3 +15,4 @@ The following is the basic workflow for using VIR:
 - You can switch between dark and light themes by using the toggle button on the top bar.
 - The left sidebar, by default, shows the current plan for today and allows you to quickly make changes or track progress.
 - VIR comes with a simple timer utility to help you with time tracking. The timer can be toggled by clicking on the timer icon on the top bar.
+- You can drag items from the **Items** or **Queue** tab onto the left side-bar to quickly add a scheduled session for it.
